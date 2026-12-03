@@ -1,0 +1,71 @@
+erms of Service
+
+Warehouse Inventory Bot
+
+Effective Date: December 3, 2026
+
+1. Acceptance of Terms
+
+By accessing or using the Warehouse Inventory Bot, you agree to these Terms of Service.
+
+2. Description of Service
+
+The bot provides automated warehouse inventory management services, including:
+
+Automatic stock tracking.
+
+Warehouse inventory updates.
+
+Stock availability reports.
+
+Inventory change monitoring.
+
+Delivery company management assistance.
+
+Processing authorized Discord webhook messages.
+
+3. Acceptable Use
+
+Users agree not to:
+
+Abuse, exploit, or intentionally disrupt the bot.
+
+Submit false or misleading inventory information.
+
+Attempt to gain unauthorized access to stored data.
+
+Access or distribute private warehouse information without permission.
+
+Violate Discord's Terms of Service or Community Guidelines.
+
+4. Data Collection and Privacy
+
+The bot processes inventory information and relevant Discord data as described in its Privacy Policy.
+
+5. Inventory Accuracy
+
+Inventory information is provided for informational purposes. The bot administrator does not guarantee that stock counts, availability, or inventory reports are always accurate or up to date.
+
+6. Service Availability
+
+The bot is intended to operate continuously. However, maintenance, hosting interruptions, technical issues, or Discord outages may affect availability.
+
+7. Third-Party Services
+
+The bot may rely on Discord, authorized webhooks, databases, and third-party hosting providers. Their respective terms and policies may also apply.
+
+8. Suspension and Termination
+
+The bot administrator reserves the right to restrict, suspend, or terminate access to the bot for misuse or violations of these terms.
+
+9. Limitation of Liability
+
+To the extent permitted by applicable law, the bot administrator is not responsible for losses resulting from inaccurate inventory information, service interruptions, missing data, or unauthorized use.
+
+10. Changes to Terms
+
+These Terms of Service may be updated as necessary. Updated terms will be published on this page.
+
+11. Contact Information
+
+For questions, support, or concerns regarding these terms, please contact the bot administrator through Discord.
