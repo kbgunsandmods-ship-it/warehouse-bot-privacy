@@ -1,0 +1,21 @@
+Privacy Policy – Warehouse Inventory Bot
+
+Effective Date: December 3, 2026
+
+Data Collection
+The bot is designed to collect warehouse stock counts, item names, inventory updates, timestamps, and relevant Discord server and channel identifiers.
+
+Data Usage
+Collected information is used to track warehouse inventory, monitor stock changes, and provide inventory reports.
+
+Data Sharing
+Inventory information is intended for authorized users. Data will not be sold or used for advertising.
+
+Data Storage and Security
+Stored information will be protected using reasonable security measures and retained only as necessary for inventory tracking.
+
+Data Removal
+Users may request removal of their associated data by contacting the bot administrator through Discord.
+
+Contact
+For questions regarding this Privacy Policy, please contact the bot administrator through Discord.
